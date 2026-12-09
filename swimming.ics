@@ -7,7 +7,7 @@ SUMMARY:Aqua Aerobics Ladies Only
 DTSTART:20261209T111500Z
 DTEND:20261209T115959Z
 UID:gladstone-AL3GXAA11151124-2026-12-09T11:15:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 1\n\nAqua aerobics is a class performed in w
+DESCRIPTION:Spaces Remaining: 2\n\nAqua aerobics is a class performed in w
  ater to music and great for those who wishing to exercise without high imp
  act. Water is a fantastic resistance tool for a whole body workout!\n\nBoo
  k session: https://activeleicester.gladstonego.cloud/book
@@ -165,16 +165,15 @@ DESCRIPTION:Spaces Remaining: 23\n\nAdult swim session for ages 16+. Enjoy
 LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:General Swim
-DTSTART:20261208T120000Z
-DTEND:20261208T124459Z
-UID:gladstone-AL2MPGS12001026-2026-12-08T12:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 32\n\nChildren under 8 must be with a parent
-  or responsible adult (16+) in the water. One adult may supervise up to 2 
- children under 8. Non-swimmers stay in specified areas. Shower before and 
- after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
- /book
-LOCATION:Aylestone Leisure Centre - Main Pool Lane 3
+SUMMARY:Aqua Aerobics Ladies Only
+DTSTART:20261216T111500Z
+DTEND:20261216T115959Z
+UID:gladstone-AL3GXAA11151124-2026-12-16T11:15:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 14\n\nAqua aerobics is a class performed in 
+ water to music and great for those who wishing to exercise without high im
+ pact. Water is a fantastic resistance tool for a whole body workout!\n\nBo
+ ok session: https://activeleicester.gladstonego.cloud/book
+LOCATION:Aylestone Leisure Centre - Teaching Pool
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:General Swim
@@ -190,7 +189,7 @@ SUMMARY:General Swim
 DTSTART:20261209T190000Z
 DTEND:20261209T195959Z
 UID:gladstone-AL3MPGS19001124-2026-12-09T19:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 35\n\nChildren under 8 must be with a parent
+DESCRIPTION:Spaces Remaining: 34\n\nChildren under 8 must be with a parent
   or responsible adult (16+) in the water. One adult may supervise up to 2 
  children under 8. Non-swimmers stay in specified areas. Shower before and 
  after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
@@ -355,22 +354,19 @@ LOCATION:Aylestone Leisure Centre - Main Pool Lane 3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:General Swim
-DTSTART:20261208T150000Z
-DTEND:20261208T155959Z
-UID:gladstone-AL2MPGS15000126-2026-12-08T15:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 45\n\nChildren under 8 must be with a parent
-  or responsible adult (16+) in the water. One adult may supervise up to 2 
- children under 8. Non-swimmers stay in specified areas. Shower before and 
- after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
- /book
+DTSTART:20261216T140000Z
+DTEND:20261216T145959Z
+UID:gladstone-QRDOKN2G26E7JFJ-2026-12-16T14:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 35\n\nBook session: https://activeleicester.
+ gladstonego.cloud/book
 LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:General Swim
-DTSTART:20261208T190000Z
-DTEND:20261208T195959Z
-UID:gladstone-AL2MPGS19001124-2026-12-08T19:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 30\n\nChildren under 8 must be with a parent
+DTSTART:20261216T190000Z
+DTEND:20261216T195959Z
+UID:gladstone-AL3MPGS19001124-2026-12-16T19:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 35\n\nChildren under 8 must be with a parent
   or responsible adult (16+) in the water. One adult may supervise up to 2 
  children under 8. Non-swimmers stay in specified areas. Shower before and 
  after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
@@ -446,7 +442,7 @@ SUMMARY:General Swim
 DTSTART:20261214T100000Z
 DTEND:20261214T105959Z
 UID:gladstone-AL1MPGS10000925-2026-12-14T10:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 30\n\nChildren under 8 must be with a parent
+DESCRIPTION:Spaces Remaining: 29\n\nChildren under 8 must be with a parent
   or responsible adult (16+) in the water. One adult may supervise up to 2 
  children under 8. Non-swimmers stay in specified areas. Shower before and 
  after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
@@ -539,20 +535,9 @@ LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lane Swim
-DTSTART:20261208T070000Z
-DTEND:20261208T075959Z
-UID:gladstone-AL2MPLS07001124-2026-12-08T07:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 23\n\nLane Swimming is for continuous swimmi
- ng along the pool length. Children under 8 must be with a parent or respon
- sible adult (16+) in the water. Shower before and after swimming.\n\nBook 
- session: https://activeleicester.gladstonego.cloud/book
-LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lane Swim
-DTSTART:20261208T080000Z
-DTEND:20261208T084459Z
-UID:gladstone-AL2MPLS08000126-2026-12-08T08:00:00Z@activeleicester
+DTSTART:20261216T070000Z
+DTEND:20261216T075959Z
+UID:gladstone-AL3MPLS07001124-2026-12-16T07:00:00Z@activeleicester
 DESCRIPTION:Spaces Remaining: 24\n\nLane Swimming is for continuous swimmi
  ng along the pool length. Children under 8 must be with a parent or respon
  sible adult (16+) in the water. Shower before and after swimming.\n\nBook 
@@ -561,27 +546,23 @@ LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lane Swim
-DTSTART:20261208T120000Z
-DTEND:20261208T124459Z
-UID:gladstone-AL2MPLS12001026-2026-12-08T12:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 23\n\nChildren under 8 must be with a parent
-  or responsible adult (16+) in the water. One adult may supervise up to 2 
- children under 8. Non-swimmers stay in specified areas. Shower before and 
- after swimming.\n\nBook session: https://activeleicester.gladstonego.cloud
- /book
+DTSTART:20261216T080000Z
+DTEND:20261216T085959Z
+UID:gladstone-AL3MPLS08001124-2026-12-16T08:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 24\n\nLane Swimming is for continuous swimmi
+ ng along the pool length. Children under 8 must be with a parent or respon
+ sible adult (16+) in the water. Shower before and after swimming.\n\nBook 
+ session: https://activeleicester.gladstonego.cloud/book
 LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Parent & Toddler Swim
-DTSTART:20261208T120000Z
-DTEND:20261208T124459Z
-UID:gladstone-AL2TPTS12001124-2026-12-08T12:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 18\n\nA fun session for pre-school aged chil
- dren. Children under 8 must be with a parent or adult (16+) in the water. 
- One adult may supervise up to 2 children under 8. Swim nappies required fo
- r those not yet toilet trained.\n\n\nBook session: https://activeleicester
- .gladstonego.cloud/book
-LOCATION:Aylestone Leisure Centre - Teaching Pool
+SUMMARY:General Swim
+DTSTART:20261216T150000Z
+DTEND:20261216T155959Z
+UID:gladstone-65QGXPIT2NNDDZ6-2026-12-16T15:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 35\n\nBook session: https://activeleicester.
+ gladstonego.cloud/book
+LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lane Swim
@@ -734,7 +715,7 @@ SUMMARY:Women Only Swim 16+ Only
 DTSTART:20261209T100000Z
 DTEND:20261209T115959Z
 UID:gladstone-AL3MPWO10000825-2026-12-09T10:00:00Z@activeleicester
-DESCRIPTION:Spaces Remaining: 28\n\nA swimming session for women aged  16 
+DESCRIPTION:Spaces Remaining: 27\n\nA swimming session for women aged  16 
  + in a comfortable and exclusive setting.\n\nBook session: https://activel
  eicester.gladstonego.cloud/book
 LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
@@ -761,6 +742,28 @@ DESCRIPTION:Spaces Remaining: 18\n\nA fun session for pre-school aged chil
  One adult may supervise up to 2 children under 8. Swim nappies required fo
  r those not yet toilet trained.\n\nBook session: https://activeleicester.g
  ladstonego.cloud/book
+LOCATION:Aylestone Leisure Centre - Teaching Pool
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Women Only Swim 16+ Only
+DTSTART:20261216T100000Z
+DTEND:20261216T115959Z
+UID:gladstone-AL3MPWO10000825-2026-12-16T10:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 30\n\nA swimming session for women aged  16 
+ + in a comfortable and exclusive setting.\n\nBook session: https://activel
+ eicester.gladstonego.cloud/book
+LOCATION:Aylestone Leisure Centre - Main Pool Lane 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Parent & Toddler Swim
+DTSTART:20261216T120000Z
+DTEND:20261216T125959Z
+UID:gladstone-AL3TPTS12001124-2026-12-16T12:00:00Z@activeleicester
+DESCRIPTION:Spaces Remaining: 18\n\nA fun session for pre-school aged chil
+ dren. Children under 8 must be with a parent or adult (16+) in the water. 
+ One adult may supervise up to 2 children under 8. Swim nappies required fo
+ r those not yet toilet trained.\n\n\nBook session: https://activeleicester
+ .gladstonego.cloud/book
 LOCATION:Aylestone Leisure Centre - Teaching Pool
 END:VEVENT
 END:VCALENDAR
